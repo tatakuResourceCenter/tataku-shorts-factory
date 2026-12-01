@@ -13,4 +13,8 @@
 ## 🪙 DAY 3 — 토큰 아끼는 키트
 👉 **[키트 폴더 열기](token-saver-kit/)** 📥 **[한 번에 받기 (zip)](https://github.com/tatakuResourceCenter/tataku-shorts-factory/raw/main/token-saver-kit/토큰절약_키트.zip)**
 
+---
+## 🥋 DAY 4 — 몸 안 쓰고 격투 동작 만드는 키트 (CMU 모캡 → Moon Animator 2)
+👉 **[키트 폴더 열기](cmu-fight-moon-kit/)** 📥 **[한 번에 받기 (zip)](https://github.com/tatakuResourceCenter/tataku-shorts-factory/raw/main/cmu-fight-moon-kit/격투모션_키트.zip)**
+
 타타꾸패밀리 · YouTube @tata-ku
