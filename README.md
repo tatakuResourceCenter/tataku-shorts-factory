@@ -13,4 +13,8 @@
 ## 🪙 DAY 3 — 토큰 아끼는 키트
 👉 **[키트 폴더 열기](token-saver-kit/)** 📥 **[한 번에 받기 (zip)](https://github.com/tatakuResourceCenter/tataku-shorts-factory/raw/main/token-saver-kit/토큰절약_키트.zip)**
 
+---
+## 🎬 DAY 4 — 블렌더 동작 왕복 · 걸음 카메라 · 곡면 얼굴
+👉 **[키트 폴더 열기](roblox-blender-cam-face/)** 📥 **[한 번에 받기 (zip)](https://github.com/tatakuResourceCenter/tataku-shorts-factory/raw/main/roblox-blender-cam-face/블렌더_카메라_얼굴_키트.zip)**
+
 타타꾸패밀리 · YouTube @tata-ku
