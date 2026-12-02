@@ -3,7 +3,7 @@
 ## 🧱 DAY 1 — 로블록스 스튜디오 + 블렌더 ↔ 클로드 MCP 연결 키트
 
 👉 **[키트 폴더 열기](roblox-mcp-kit/)**
-📥 **[키트 한 번에 받기 (zip)](https://github.com/tatakuResourceCenter/tataku-shorts-factory/raw/main/roblox-mcp-kit/로블록스_클로드_MCP_연결키트.zip)**
+📥 **[한 번에 받기 (zip)](https://github.com/tatakuResourceCenter/tataku-shorts-factory/raw/main/roblox-mcp-kit/로블록스_클로드_MCP_연결키트.zip)**
 
 ---
 ## 💥 DAY 2 — 로블록스 액션 쇼츠 키트
@@ -14,7 +14,11 @@
 👉 **[키트 폴더 열기](token-saver-kit/)** 📥 **[한 번에 받기 (zip)](https://github.com/tatakuResourceCenter/tataku-shorts-factory/raw/main/token-saver-kit/토큰절약_키트.zip)**
 
 ---
-## 🎬 DAY 4 — 블렌더 동작 왕복 · 걸음 카메라 · 곡면 얼굴
+## 🥋 DAY 4 — 몸 안 쓰고 격투 동작 만드는 키트 (CMU 모캡 → Moon Animator 2)
+👉 **[키트 폴더 열기](cmu-fight-moon-kit/)** 📥 **[한 번에 받기 (zip)](https://github.com/tatakuResourceCenter/tataku-shorts-factory/raw/main/cmu-fight-moon-kit/격투모션_키트.zip)**
+
+---
+## 🎬 DAY 5 — 블렌더 동작 왕복 · 걸음 카메라 · 곡면 얼굴
 👉 **[키트 폴더 열기](roblox-blender-cam-face/)** 📥 **[한 번에 받기 (zip)](https://github.com/tatakuResourceCenter/tataku-shorts-factory/raw/main/roblox-blender-cam-face/블렌더_카메라_얼굴_키트.zip)**
 
 타타꾸패밀리 · YouTube @tata-ku
