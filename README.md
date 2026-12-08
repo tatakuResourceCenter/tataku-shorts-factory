@@ -25,4 +25,8 @@
 ## 🎯 DAY 6 — 한 번에 제대로 키트 (AI한테 대충 15번 vs 제대로 1번)
 👉 **[키트 폴더 열기](do-it-right-once-kit/)** 📥 **[한 번에 받기 (zip)](https://github.com/tatakuResourceCenter/tataku-shorts-factory/raw/main/do-it-right-once-kit/한번에제대로_키트.zip)**
 
+---
+## 🏢 DAY 7 — AI 팀 만들기 키트 (리서처 · 제작자 · 검수자, 어떤 분야든)
+👉 **[키트 폴더 열기](ai-team-builder-kit/)** 📥 **[한 번에 받기 (zip)](https://github.com/tatakuResourceCenter/tataku-shorts-factory/raw/main/ai-team-builder-kit/AI팀만들기_키트.zip)**
+
 타타꾸패밀리 · YouTube @tata-ku
