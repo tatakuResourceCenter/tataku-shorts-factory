@@ -21,4 +21,8 @@
 ## 🎬 DAY 5 — 블렌더 동작 왕복 · 걸음 카메라 · 곡면 얼굴
 👉 **[키트 폴더 열기](roblox-blender-cam-face/)** 📥 **[한 번에 받기 (zip)](https://github.com/tatakuResourceCenter/tataku-shorts-factory/raw/main/roblox-blender-cam-face/블렌더_카메라_얼굴_키트.zip)**
 
+---
+## 🎯 DAY 6 — 한 번에 제대로 키트 (AI한테 대충 15번 vs 제대로 1번)
+👉 **[키트 폴더 열기](do-it-right-once-kit/)** 📥 **[한 번에 받기 (zip)](https://github.com/tatakuResourceCenter/tataku-shorts-factory/raw/main/do-it-right-once-kit/한번에제대로_키트.zip)**
+
 타타꾸패밀리 · YouTube @tata-ku

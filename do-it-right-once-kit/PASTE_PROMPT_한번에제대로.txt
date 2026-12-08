@@ -1,0 +1,29 @@
+[목표] 만들 것을 한 줄로:
+[완성 기준] 이게 되면 끝이다 (확인할 수 있는 형태로):
+[재사용] 참고하거나 그대로 가져올 기존 자료:
+[금지] 하지 말아야 할 것:
+
+진행 방식:
+1. 시작 전에 '해야 할 일 체크리스트'와 '완성 기준을 어떻게 확인할지'를 표로 먼저 보여줘.
+   모르는 게 있으면 이때 한 번에 몰아서 질문해.
+2. 내가 확인하면, 그 뒤로는 중간에 묻지 말고 끝까지 완성해.
+3. 넘기기 전에 체크리스트의 모든 항목을 네가 직접 검사해.
+   일부만 보고 '됐다'고 하지 말고, 확인 못 한 항목이 있으면 넘기지 말고 마저 확인해.
+4. 하나를 고치면, 그것과 연결된 부분이 망가지지 않았는지도 같이 확인해.
+5. 보고는 '확인한 것 / 고친 것 / 남은 위험' 표로만 짧게.
+
+----- English -----
+
+[Goal] What to make, in one line:
+[Done when] It is finished when (in a checkable form):
+[Reuse] Existing material to reference or carry over:
+[Don't] Things to avoid:
+
+How to work:
+1. Before starting, show me a table: the checklist of work and how each item will be verified.
+   Ask all your questions at once, here.
+2. After I confirm, finish everything without stopping to ask.
+3. Before handing over, check every checklist item yourself.
+   Never say "done" after checking only part of it; if something is unchecked, check it first.
+4. When you fix one thing, also check that the things connected to it still work.
+5. Report only as a short table: checked / fixed / remaining risks.
