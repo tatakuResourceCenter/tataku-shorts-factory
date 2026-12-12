@@ -29,4 +29,8 @@
 ## 🏢 DAY 7 — AI 팀 만들기 키트 (리서처 · 제작자 · 검수자, 어떤 분야든)
 👉 **[키트 폴더 열기](ai-team-builder-kit/)** 📥 **[한 번에 받기 (zip)](https://github.com/tatakuResourceCenter/tataku-shorts-factory/raw/main/ai-team-builder-kit/AI팀만들기_키트.zip)**
 
+---
+## ❄️ DAY 8 — 바탕화면 살리기 키트 (눈싸움 · 작업줄 캐릭터 · AI 라이브 월)
+👉 **[키트 폴더 열기](desktop-alive-kit/)** 📥 **[한 번에 받기 (zip)](https://github.com/tatakuResourceCenter/tataku-shorts-factory/raw/main/desktop-alive-kit/바탕화면살리기_키트.zip)**
+
 타타꾸패밀리 · YouTube @tata-ku
