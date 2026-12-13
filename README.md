@@ -34,6 +34,14 @@
 👉 **[키트 폴더 열기](desktop-alive-kit/)** 📥 **[한 번에 받기 (zip)](https://github.com/tatakuResourceCenter/tataku-shorts-factory/raw/main/desktop-alive-kit/바탕화면살리기_키트.zip)**
 
 ---
+## 🏙️ 연구소 ep9 — AI가 못 만든다던 3D 로블록스 쇼츠 엔진 (Town Story Engine)
+아이디어만 말하면 대본·캐릭터·목소리·렌더까지. 캐릭터 33명, 세트 20개+, 비용 0원.
+만든 사람: **Cocajola** · 라이선스 **MIT** · 원본: **[CocajolaOffical/town-story-engine](https://github.com/CocajolaOffical/town-story-engine)**
+👉 **[엔진 폴더 열기](town-story-engine/)** · 설치 프롬프트: **[설치_프롬프트.md](town-story-engine/설치_프롬프트.md)** · 출처: **[출처_CREDIT.md](town-story-engine/출처_CREDIT.md)**
+📥 **[원본 엔진 통째로 받기 (zip)](https://github.com/CocajolaOffical/town-story-engine/archive/refs/heads/main.zip)**
+※ 로블록스 옷·무료 음성은 상업적으로 쓸 때 조건 확인
+
+---
 ## 🔔 클로드 네온 알림 (Claude Neon Alerts)
 클로드가 일을 끝냈거나 내 답·허락을 기다릴 때 화면 가운데 네온 팝업 + 텔레그램 알림 (윈도우)
 👉 **[폴더 열기](claude-neon-alerts/)** · 설치 프롬프트: **[PROMPT.md](claude-neon-alerts/PROMPT.md)**
