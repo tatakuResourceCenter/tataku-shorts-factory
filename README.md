@@ -30,7 +30,12 @@
 👉 **[키트 폴더 열기](ai-team-builder-kit/)** 📥 **[한 번에 받기 (zip)](https://github.com/tatakuResourceCenter/tataku-shorts-factory/raw/main/ai-team-builder-kit/AI팀만들기_키트.zip)**
 
 ---
-## ❄️ DAY 8 — 바탕화면 살리기 키트 (눈싸움 · 작업줄 캐릭터 · AI 라이브 월)
+## ❄️ DAY 8 — 바탕화면 살리기 키트 (눈싸움 · 라이브 월 · 클로드 작업 엿보기, 윈도우·맥)
 👉 **[키트 폴더 열기](desktop-alive-kit/)** 📥 **[한 번에 받기 (zip)](https://github.com/tatakuResourceCenter/tataku-shorts-factory/raw/main/desktop-alive-kit/바탕화면살리기_키트.zip)**
+
+---
+## 🔔 클로드 네온 알림 (Claude Neon Alerts)
+클로드가 일을 끝냈거나 내 답·허락을 기다릴 때 화면 가운데 네온 팝업 + 텔레그램 알림 (윈도우)
+👉 **[폴더 열기](claude-neon-alerts/)** · 설치 프롬프트: **[PROMPT.md](claude-neon-alerts/PROMPT.md)**
 
 타타꾸패밀리 · YouTube @tata-ku
